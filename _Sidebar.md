@@ -1,11 +1,12 @@
 #### Resources
-* [NATS Roadmap](https://github.com/nats-io/roadmap/blob/master/ROADMAP.md)
-* [Project Pages](https://github.com/nats-io/roadmap/wiki)
+* [NATS Master Project Plan](https://github.com/nats-io/roadmap/)
+* [NATS Roadmap](https://github.com/nats-io/gnatsd/blob/master/ROADMAP.md)
+* [Project Pages](https://github.com/nats-io/gnatsd/wiki)
   * [gnatsd/0.10.0](https://github.com/nats-io/gnatsd/wiki/0.10.0-Milestone-Project-Page)
   * [gnatsd/1.0.0](https://github.com/nats-io/gnatsd/wiki/1.0.0-Milestone-Project-Page)
 
 
 #### Process
-* [Open Source Planning Process](https://github.com/nats-io/roadmap/wiki/Open-Source-Planning-Process)
-* [Sprint Meetings](https://github.com/nats-io/roadmap/wiki/Sprint-Meetings)
-* [Issue Lifecycle](https://github.com/nats-io/roadmap/wiki/Issue-Lifecycle)
+* [Open Source Planning Process](https://github.com/nats-io/gnatsd/wiki/Open-Source-Planning-Process)
+* [Sprint Meetings](https://github.com/nats-io/gnatsd/wiki/Sprint-Meetings)
+* [Issue Lifecycle](https://github.com/nats-io/gnatsd/wiki/Issue-Lifecycle)

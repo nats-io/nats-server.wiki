@@ -1,3 +1,5 @@
+##**NOTE: THIS IS A DRAFT DOCUMENT**
+
 ### Goal
 A lightweight process that emphasizes openness and ensures that the Community -- every user -- can be an integral part of Project Planning. 
 

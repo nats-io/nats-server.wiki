@@ -1,3 +1,5 @@
+##**NOTE: THIS IS A DRAFT DOCUMENT**
+
 Major decisions affecting the [NATS Roadmap](https://github.com/nats-io/gnatsd/blob/master/ROADMAP.md) are discussed during these fortnightly meetings.
 
 The expected outcome of a Sprint Meeting is to review (or define) the next [Milestone](https://github.com/nats-io/gnatsd/milestones) and organize work for the 2-week Sprint.

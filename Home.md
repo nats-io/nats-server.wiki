@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/nats-io/nats-site/master/src/img/large-logo.png)
 
-## NATS Project Planning
+## NATS Project Planning [DRAFT]
 
 The **NATS Project** uses an [Open-Source Planning Process](https://github.com/nats-io/gnatsd/wiki/Open-Source-Planning-Process) to define the [NATS Roadmap](https://github.com/nats-io/gnatsd/blob/master/ROADMAP.md) and the content of each [Milestone](https://github.com/nats-io/gnatsd/milestones).
 

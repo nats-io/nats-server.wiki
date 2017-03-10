@@ -9,4 +9,5 @@
 #### Process
 * [Open Source Planning Process](https://github.com/nats-io/gnatsd/wiki/Open-Source-Planning-Process)
 * [Sprint Meetings](https://github.com/nats-io/gnatsd/wiki/Sprint-Meetings)
+* [Release Meetings](https://github.com/nats-io/gnatsd/wiki/Release-Meetings)
 * [Issue Lifecycle](https://github.com/nats-io/gnatsd/wiki/Issue-Lifecycle)
